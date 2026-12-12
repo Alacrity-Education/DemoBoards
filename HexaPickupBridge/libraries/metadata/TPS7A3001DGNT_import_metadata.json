@@ -1,0 +1,119 @@
+{
+  "part_name": "TPS7A3001DGNT",
+  "library_name": "HexaPickupBridge",
+  "symbol_library_name": "HexaPickupBridge",
+  "footprint_library_name": "HexaPickupBridge",
+  "project_root": "/home/alex.lucaci/Projects/HexaPickupBridge",
+  "source_zip": "/home/alex.lucaci/Downloads/ul_TPS7A3001DGNT.zip",
+  "imported_at": "2026-12-12T03:21:41",
+  "imported_assets": {
+    "selected_symbol_library": "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.kicad_sym",
+    "selected_footprint_library": "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty",
+    "selected_model_library": "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/3dmodels",
+    "symbol_libraries": [
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.kicad_sym"
+    ],
+    "source_symbol_libraries": [
+      "KiCADv6/2026-12-12_01-20-47.kicad_sym"
+    ],
+    "merged_symbols": [
+      {
+        "target_symbol_library": "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.kicad_sym",
+        "merged_symbol_names": [
+          "TPS7A3001DGNT"
+        ],
+        "replaced_existing_symbols": [],
+        "updated": true,
+        "message": "Merged 1 symbol(s)."
+      }
+    ],
+    "footprints": [
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-L.kicad_mod",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-M.kicad_mod",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57.kicad_mod"
+    ],
+    "models_3d": [],
+    "datasheets": [],
+    "source_zip": "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/source_zips/TPS7A3001DGNT_ul_TPS7A3001DGNT.zip",
+    "metadata": null,
+    "3d_path_fix": {
+      "updated_footprints": [],
+      "skipped_footprints": [
+        "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-L.kicad_mod",
+        "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-M.kicad_mod",
+        "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57.kicad_mod"
+      ],
+      "available_models": [],
+      "model_matches": []
+    },
+    "library_table_update": {
+      "footprint_table_updated": false,
+      "symbol_tables_updated": [],
+      "symbol_tables_skipped": [
+        "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.kicad_sym"
+      ]
+    },
+    "symbol_footprint_link": [
+      {
+        "symbol_library": "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.kicad_sym",
+        "updated": true,
+        "symbol_name": "TPS7A3001DGNT",
+        "default_footprint": "HexaPickupBridge:DGN8_1P89X1P57",
+        "footprint_filters": [
+          "HexaPickupBridge:DGN8_1P89X1P57-L",
+          "HexaPickupBridge:DGN8_1P89X1P57-M",
+          "HexaPickupBridge:DGN8_1P89X1P57"
+        ],
+        "ki_fp_filters_value": "HexaPickupBridge:DGN8_1P89X1P57-L HexaPickupBridge:DGN8_1P89X1P57-M HexaPickupBridge:DGN8_1P89X1P57",
+        "filter_mode": "exact",
+        "include_default_in_filters": true,
+        "available_footprints": [
+          "HexaPickupBridge:DGN8_1P89X1P57-L",
+          "HexaPickupBridge:DGN8_1P89X1P57-M",
+          "HexaPickupBridge:DGN8_1P89X1P57"
+        ]
+      }
+    ],
+    "symbol_style_update": {
+      "symbol_library": "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.kicad_sym",
+      "updated": true,
+      "styled_symbol_names": [
+        "TPS7A3001DGNT"
+      ],
+      "style": {
+        "line_width_mm": 0.254,
+        "line_color": "#840000",
+        "fill_mode": "kicad_default",
+        "fill_color": "#FFFFC2",
+        "font_size_mm": 1.27,
+        "pin_length_mm": 2.54,
+        "use_default_colors": true
+      }
+    },
+    "backups": [
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.kicad_sym",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-L.kicad_mod",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-M.kicad_mod",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57.kicad_mod",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.kicad_sym",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.kicad_sym",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-L.kicad_mod",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-M.kicad_mod",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57.kicad_mod",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/fp-lib-table",
+      "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/backups/2026-12-12_03-21-41/sym-lib-table"
+    ],
+    "skipped_existing": false,
+    "existing_assets": {
+      "already_exists": false,
+      "source_symbol_names": [
+        "TPS7A3001DGNT"
+      ],
+      "existing_footprints": [
+        "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-L.kicad_mod",
+        "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57-M.kicad_mod",
+        "/home/alex.lucaci/Projects/HexaPickupBridge/libraries/HexaPickupBridge.pretty/DGN8_1P89X1P57.kicad_mod"
+      ]
+    }
+  }
+}
