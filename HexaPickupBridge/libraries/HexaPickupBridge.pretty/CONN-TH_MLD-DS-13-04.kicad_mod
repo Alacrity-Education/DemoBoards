@@ -34,8 +34,8 @@
 	(fp_line (start -9.70 -9.30) (end 9.70 -9.30) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 9.70 -9.30) (end 9.70 10.70) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 9.70 10.70) (end -9.70 10.70) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/libraries/HexaPickupBridge.3dshapes/CONN-TH_MLD-DS-13-04.wrl"
-		(offset (xyz 0.000 0.000 0.000))
+	(model "${KIPRJMOD}/libraries/HexaPickupBridge.3dshapes/CONN-TH_MLD-DS-13-04.step"
+		(offset (xyz 0.000 4.736 22.629))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
 	)

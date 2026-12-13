@@ -10866,9 +10866,9 @@
 			(uuid "fdbcbb33-08e1-414f-b3d1-cd4fc406e121")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/HexaPickupBridge.3dshapes/PWRM-TH_WRBXXXXS-3WR2.wrl"
+		(model "${KIPRJMOD}/libraries/HexaPickupBridge.3dshapes/PWRM-TH_WRBXXXXS-3WR2.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -2.24 6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12736,9 +12736,9 @@
 			(uuid "e4d212be-0193-4f95-bde1-d8f465c3d7ec")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/HexaPickupBridge.3dshapes/CONN-TH_MLD-DS-13-04.wrl"
+		(model "${KIPRJMOD}/libraries/HexaPickupBridge.3dshapes/CONN-TH_MLD-DS-13-04.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 4.736 22.629)
 			)
 			(scale
 				(xyz 1 1 1)
