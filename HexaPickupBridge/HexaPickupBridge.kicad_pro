@@ -549,7 +549,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "HexaPickupBridge.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

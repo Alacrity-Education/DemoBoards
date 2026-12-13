@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "HexaPickupBridge:BarrelJack_GCT_DCJ200-10-A_Horizontal"
+		(property "Footprint" "HexaPickupBridge:DCJack_Switchcraft_RAPC722X_Horizontal"
 			(at 1.27 -1.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42,7 +42,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C3095256.pdf"
 			(at 1.27 -1.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75,7 +75,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "BarrelJack*"
+		(property "ki_fp_filters" "BarrelJack* DCJack*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

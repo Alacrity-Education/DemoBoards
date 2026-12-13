@@ -1,0 +1,347 @@
+(footprint "DCJack_Switchcraft_RAPC722X_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Switchcraft RAPC722X right-angle PCB DC power jack, 2.0 mm (0.080 in) pin, 6.3 mm opening, switched; recommended PC board layout from Switchcraft customer drawing RAPC722X rev A, https://www.lcsc.com/datasheet/C3095256.pdf")
+	(tags "connector barrel jack DC power Switchcraft RAPC722X")
+	(property "Reference" "REF**"
+		(at 0 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "8e35f8f2-73ba-4557-a666-6c644cd522e0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DCJack_Switchcraft_RAPC722X_Horizontal"
+		(at 0 15.5 0)
+		(layer "F.Fab")
+		(uuid "9ae0a7c3-e221-49fc-8f58-f761dd0c9138")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C3095256.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12ddda6a-d8ee-4eb6-9bb8-bf6729e7b7cb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "504fccad-0080-41b2-ab58-5da44f1006a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.9 -1.17)
+		(end -4.9 0.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9400a466-ecfc-4b1b-99a9-7b14c57f3316")
+	)
+	(fp_line
+		(start -4.6 -0.87)
+		(end -2.6 -0.87)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5e45066c-5c05-45d3-9ea8-d2ba5b694bbf")
+	)
+	(fp_line
+		(start -4.6 13.85)
+		(end -4.6 -0.87)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fbdfecb8-3d95-494c-b6b1-162ac259e4fa")
+	)
+	(fp_line
+		(start -3.2 -1.17)
+		(end -4.9 -1.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07e5f62d-0e64-43de-bb93-b3f36512c852")
+	)
+	(fp_line
+		(start 2.6 -0.87)
+		(end 4.6 -0.87)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "519804bd-9069-4c32-8bdf-a75a1bcee98a")
+	)
+	(fp_line
+		(start 4.6 -0.87)
+		(end 4.6 0.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "475e749a-c8f2-4531-be22-bc5de2705285")
+	)
+	(fp_line
+		(start 4.6 5.2)
+		(end 4.6 13.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5b612a2-b75e-4df6-954c-856595781094")
+	)
+	(fp_line
+		(start 4.6 13.85)
+		(end -4.6 13.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a9b5de9-478e-4188-a6cd-02a840a9ea91")
+	)
+	(fp_line
+		(start -5 -1.6)
+		(end -5 14.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4a447984-0601-40b7-8168-fd8028e9f57d")
+	)
+	(fp_line
+		(start -5 14.25)
+		(end 5 14.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d2d4fe26-7226-484c-8f87-53687d9a29d1")
+	)
+	(fp_line
+		(start 5 -1.6)
+		(end -5 -1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "324ac20a-499b-423f-accb-9f4f9a98249d")
+	)
+	(fp_line
+		(start 5 0.3)
+		(end 5 -1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "13a35004-1f11-4b3f-ad78-4582e2111d63")
+	)
+	(fp_line
+		(start 5 14.25)
+		(end 5 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1ad53e6a-9016-43fc-a113-1c499417c4a3")
+	)
+	(fp_line
+		(start 6.3 0.3)
+		(end 5 0.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ed61dcfa-985c-4d9a-92f4-4105ce069463")
+	)
+	(fp_line
+		(start 6.3 0.3)
+		(end 6.3 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "35c4f141-4ab4-460f-a13b-2e3aa615ce53")
+	)
+	(fp_line
+		(start 6.3 5.5)
+		(end 5 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ace333cc-dccd-46ba-8aae-8df916f599e3")
+	)
+	(fp_line
+		(start -4.5 0.24)
+		(end -3.5 -0.76)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ca541348-8958-425a-abbd-7c7df3eff7e1")
+	)
+	(fp_line
+		(start -4.5 13.74)
+		(end -4.5 0.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a3ed4831-e060-48f1-bc8b-27a8c4089163")
+	)
+	(fp_line
+		(start 4.5 -0.76)
+		(end -3.5 -0.76)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c33a6991-46ed-4602-9273-9ed36623927c")
+	)
+	(fp_line
+		(start 4.5 -0.76)
+		(end 4.5 13.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a554deab-b672-4e8d-9ae0-654902f63b87")
+	)
+	(fp_line
+		(start 4.5 13.74)
+		(end -4.5 13.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "398f622a-cfb0-4d81-ae7b-47997a38812c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(uuid "d57062af-7322-4347-90ba-f2ccd007a82f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.5 13.74)
+		(end 5.5 13.74)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85d87b8a-a44f-4af1-91ec-cfafa9353c3f")
+	)
+	(fp_line
+		(start -5.5 10.28)
+		(end 5.5 10.28)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43bd5232-a9ab-427d-9263-37a4e6b0fc65")
+	)
+	(fp_text user "Wall"
+		(at 0 12.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "36b08a79-83c8-4a41-ba80-dc9f90caf7ad")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 4.6 2)
+		(drill oval 3.56 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "000b4789-ca92-4b55-b8c8-cf734a43c033")
+	)
+	(pad "2" thru_hole oval
+		(at 0 6.25)
+		(size 4.2 1.8)
+		(drill oval 3.05 0.76)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "43793db9-da61-494e-95bb-84005586b8e3")
+	)
+	(pad "3" thru_hole oval
+		(at 4.8 3)
+		(size 1.8 4.2)
+		(drill oval 0.76 3.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "56b1af99-c4ba-422c-8a5c-a23e949a18fe")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/HexaPickupBridge.3dshapes/RAPC722X.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

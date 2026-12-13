@@ -26,6 +26,12 @@ fp-info-cache
 *.ses
 *.net
 
+# SolidCraft: lock file while a design is open, backup written on every save.
+.~*.lock
+*.sc.bak
+# NFS placeholder for a file deleted while still open.
+.nfs*
+
 # --- Large media: keep out of git, it lands in every clone forever ----------
 # Host videos elsewhere (release asset, video site) and link them from the docs.
 *.[mM][pP]4

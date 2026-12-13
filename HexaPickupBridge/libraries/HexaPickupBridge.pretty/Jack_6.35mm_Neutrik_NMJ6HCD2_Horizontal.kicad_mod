@@ -386,6 +386,38 @@
 			)
 		)
 	)
+	(fp_line
+		(start 16.7 -2)
+		(end 16.7 18.23)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4948be82-4a93-41c3-9992-0d007dd21af6")
+	)
+	(fp_line
+		(start 21.3 -2)
+		(end 21.3 18.23)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0939d874-b8eb-4eaf-ad23-b3a79d28ea01")
+	)
+	(fp_text user "Wall"
+		(at 19 8.115 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c6b9b83d-af74-48eb-9493-67d1e48ead24")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(pad "R" thru_hole circle
 		(at 6.35 0)
 		(size 3 3)

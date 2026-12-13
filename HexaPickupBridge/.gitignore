@@ -15,6 +15,12 @@ fp-info-cache
 *.ses
 *.net
 
+# SolidCraft: lock file while a design is open, backup written on every save.
+.~*.lock
+*.sc.bak
+# NFS placeholder for a file deleted while still open.
+.nfs*
+
 # Library importer: automatic snapshots taken before each import.
 # The real libraries/ files are the source of truth, history lives in git.
 libraries/backups/
