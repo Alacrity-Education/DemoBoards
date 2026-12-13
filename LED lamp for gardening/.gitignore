@@ -1,0 +1,20 @@
+# LED lamp for gardening (KiCad project)
+
+# KiCad: machine-local / transient files
+*-backups/
+.history/
+_autosave-*
+*.kicad_prl
+fp-info-cache
+*.lck
+~*.lck
+*-bak
+*.bak
+*.bck
+*.dsn
+*.ses
+*.net
+
+# JLCPCB plugin: local parts-cache database.
+# The gerbers / BOM / CPL under jlcpcb/ are kept as order-ready outputs.
+jlcpcb/project.db

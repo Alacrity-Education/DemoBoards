@@ -1,0 +1,25 @@
+# HexaPickupBridge (KiCad project)
+
+# KiCad: machine-local / transient files
+*-backups/
+.history/
+_autosave-*
+*.kicad_prl
+fp-info-cache
+*.lck
+~*.lck
+*-bak
+*.bak
+*.bck
+*.dsn
+*.ses
+*.net
+
+# Library importer: automatic snapshots taken before each import.
+# The real libraries/ files are the source of truth, history lives in git.
+libraries/backups/
+
+# Large media: do not commit videos here. docs/IMG_3701.MP4 (26 MB) was ~half
+# of the whole repo history. Host it elsewhere and link it from docs/.
+docs/*.[mM][pP]4
+docs/*.[mM][oO][vV]
