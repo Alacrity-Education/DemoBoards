@@ -660,6 +660,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3587,6 +3710,12 @@
 		(uuid "064af824-7cd7-4a80-81e2-e34a0454dec1")
 	)
 	(junction
+		(at 266.7 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a2fc390-b0c9-41a9-9004-168e0618f947")
+	)
+	(junction
 		(at 226.06 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3677,6 +3806,12 @@
 		(uuid "4649eb67-9378-4fe6-93c0-fb571c2a3e85")
 	)
 	(junction
+		(at 140.97 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c3a2b9d-b941-42b5-be0e-a1bac14c3282")
+	)
+	(junction
 		(at 182.88 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3705,6 +3840,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "684ec697-2441-4b52-bf5a-c5b5bc5c693b")
+	)
+	(junction
+		(at 266.7 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c814678-fb35-43a0-8ec7-c19cb69fc4b4")
 	)
 	(junction
 		(at 91.44 48.26)
@@ -3759,6 +3900,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3ca9cb4-cb79-4b76-843f-9337fdd64424")
+	)
+	(junction
+		(at 226.06 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6cccd00-ca4c-4e31-b96f-412154b9fd1b")
 	)
 	(junction
 		(at 196.85 21.59)
@@ -3819,6 +3966,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db68add2-9ad0-4409-b74d-87703b4da4d9")
+	)
+	(junction
+		(at 133.35 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db8b6ef8-bdee-49a8-9da8-0b8abe99dedd")
 	)
 	(junction
 		(at 264.16 21.59)
@@ -4040,7 +4193,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 85.09) (xy 269.24 85.09)
+			(xy 264.16 85.09) (xy 266.7 85.09)
 		)
 		(stroke
 			(width 0)
@@ -4360,6 +4513,16 @@
 	)
 	(wire
 		(pts
+			(xy 266.7 21.59) (xy 269.24 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c2785af-e0aa-48ea-9e0b-53f767e33c35")
+	)
+	(wire
+		(pts
 			(xy 242.57 30.48) (xy 245.11 30.48)
 		)
 		(stroke
@@ -4540,7 +4703,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 53.34) (xy 226.06 39.37)
+			(xy 226.06 53.34) (xy 226.06 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4800,6 +4963,26 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 49.53) (xy 226.06 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83b2f07a-36da-426b-984c-f9b43b3b1e10")
+	)
+	(wire
+		(pts
+			(xy 266.7 85.09) (xy 269.24 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "842f1b12-d8be-49d7-aed0-7a27f432e240")
+	)
+	(wire
+		(pts
 			(xy 140.97 48.26) (xy 153.67 48.26)
 		)
 		(stroke
@@ -4890,16 +5073,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 66.04) (xy 121.92 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9012021f-efa3-4999-b977-1c063f1c7c04")
-	)
-	(wire
-		(pts
 			(xy 182.88 48.26) (xy 182.88 21.59)
 		)
 		(stroke
@@ -4980,7 +5153,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 21.59) (xy 269.24 21.59)
+			(xy 264.16 21.59) (xy 266.7 21.59)
 		)
 		(stroke
 			(width 0)
@@ -5080,7 +5253,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 66.04) (xy 130.81 66.04)
+			(xy 140.97 66.04) (xy 133.35 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5127,6 +5300,16 @@
 			(type default)
 		)
 		(uuid "bcc5cbb1-b86a-491c-8178-ffd7f0f75a05")
+	)
+	(wire
+		(pts
+			(xy 121.92 66.04) (xy 130.81 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdaf4f37-b983-4282-a9a6-61daa72fe053")
 	)
 	(wire
 		(pts
@@ -5240,6 +5423,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 66.04) (xy 130.81 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d51a0f3f-bf78-4c9e-ba45-ba51530bdf9e")
+	)
+	(wire
+		(pts
 			(xy 186.69 67.31) (xy 186.69 73.66)
 		)
 		(stroke
@@ -5267,6 +5460,16 @@
 			(type default)
 		)
 		(uuid "d9aa9f65-3008-49d0-ac1d-7df09f9670bb")
+	)
+	(wire
+		(pts
+			(xy 140.97 45.72) (xy 140.97 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dee686ea-5fe8-4267-8b2d-bd2ad5b9f065")
 	)
 	(wire
 		(pts
@@ -6989,6 +7192,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 140.97 66.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17415dd9-3dda-46a8-80e6-4448a2df0c1e")
+		(property "Reference" "TP5"
+			(at 143.51 68.0719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 70.6119 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 135.89 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 140.97 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae15d30c-86ad-4e33-aa95-a84613574430")
+		)
+		(instances
+			(project "HexaPickupBridge"
+				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 27.94 107.95 0)
 		(unit 1)
@@ -7741,6 +8023,85 @@
 			(project "HexaPickupBridge"
 				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 266.7 85.09 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2da02a91-43f7-47f7-b02b-917df3a8f23e")
+		(property "Reference" "TP2"
+			(at 269.24 87.1219 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "-7V"
+			(at 269.24 89.6619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 261.62 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 266.7 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcbd8b10-9a0b-4b84-a40c-4a7f46e7def2")
+		)
+		(instances
+			(project "HexaPickupBridge"
+				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -9714,6 +10075,85 @@
 			(project "HexaPickupBridge"
 				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
 					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 140.97 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64e1257a-2a90-459c-b34f-0b279920ad21")
+		(property "Reference" "TP4"
+			(at 143.51 41.1479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "9V"
+			(at 143.51 43.6879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 146.05 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 140.97 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e577342-157f-468a-9884-d89b7333741b")
+		)
+		(instances
+			(project "HexaPickupBridge"
+				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -12255,6 +12695,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 133.35 66.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9df70693-66e1-42c6-a231-30c103d97b88")
+		(property "Reference" "TP6"
+			(at 135.89 68.0719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 135.89 70.6119 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 128.27 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 133.35 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20bc02e3-cf18-42e4-9965-5ea26a615ddd")
+		)
+		(instances
+			(project "HexaPickupBridge"
+				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x08_Pin")
 		(at 250.19 116.84 0)
 		(unit 1)
@@ -14730,6 +15249,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 226.06 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2b19009-0cc6-4b31-9b83-20663a6182ae")
+		(property "Reference" "TP3"
+			(at 231.14 48.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GNDS"
+			(at 231.14 50.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 226.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 226.06 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7f3ded8-c0f4-4551-8f07-ec49f66a211d")
+		)
+		(instances
+			(project "HexaPickupBridge"
+				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 91.44 59.69 0)
 		(mirror y)
@@ -14839,6 +15437,85 @@
 			(project "HexaPickupBridge"
 				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 266.7 21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8d4bb5f-fa71-4ca2-afb3-00cf22d4187d")
+		(property "Reference" "TP1"
+			(at 269.24 17.0179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+7V"
+			(at 269.24 19.5579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 271.78 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 266.7 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "785fe11d-d605-4a1c-92f4-3627a268806f")
+		)
+		(instances
+			(project "HexaPickupBridge"
+				(path "/f625a35a-b046-454c-a7c2-d3b0076abf92"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
